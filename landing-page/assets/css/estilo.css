@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+.item{
+
+    background-color: brown;
+    margin-right: 10px;
+    height: 300px;
+    width: 300px;
+    display: inline-block;
+
+}
+.beneficios{
+    text-align: center;
+}

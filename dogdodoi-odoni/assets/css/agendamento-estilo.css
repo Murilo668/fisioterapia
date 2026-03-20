@@ -1,0 +1,27 @@
+h1{
+    text-align:left ;
+    text-transform: capitalize;
+    color: #9d5118;
+    text-shadow: 0px 9px 4px #753737;
+}
+
+h3 { border: 2px solid black;
+    border-radius: 10px;
+
+}
+
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style:italic;
+    letter-spacing: 1px;
+    font-size: medium;
+}
+
+body { background-color: rgb(235, 184, 118);}
+
+h4{text-align:center ;
+    text-transform: capitalize;
+    color: #9d5118;
+    text-shadow: 0px 9px 4px #753737;
+    font-size: 30px;
+}
